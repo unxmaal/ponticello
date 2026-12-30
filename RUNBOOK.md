@@ -15,7 +15,7 @@ Part 1 is for everyone. Part 2 is the contract that all code must match. Part 3 
 4. **A lost location is never a removal.** On 2026-12-26 Music.app lost 23,823 of 24,501 file locations while every file was safe on the music drive. Such tracks are *held*: the player keeps what it has.
 5. **More than one media root.** Some tracks live in `/Volumes/MUSIC/Music/albums`.
 6. **Locations come from `fileTracks`.** Asking `tracks.location()` fails for the whole playlist when one member is cloud-only (seen 2026-12-26).
-7. **GitHub holds `main`.** Since 2026-12-30 it is public. The maintainer's own work needs no pull request. The tracker is `br` and stays on the maintainer's machine.
+7. **GitHub holds `main`.** Since 2026-12-30 it is public. The maintainer's own work needs no pull request. Open work is in GitHub issues. `br`, on the maintainer's machine, only hands out the tasks of this runbook.
 8. **The player side must work without root.**
 9. **Plays and skips are core, not optional.** The owner's smart playlists rotate: a song leaves when it is played or skipped and comes back later. Without the way back to Music.app they stand still. Section 8 of the plan is done in stage H, before the button. Ratings came last, in stage V (the owner, 2026-12-29: both ways, writing into Music.app off until they say so).
 10. **Two histories of our own.** The player keeps each listen as raw facts; the Mac keeps a copy in a ledger. What counts as a play or a skip is decided later, from those facts. If Apple stops keeping these numbers, nothing is lost.
