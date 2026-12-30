@@ -1,0 +1,21 @@
+#[derive(Debug, Clone, PartialEq)]
+pub struct TrackFacts {
+    pub id: String,
+    pub title: String,
+    pub artist: String,
+    pub album: String,
+    pub album_artist: String,
+    pub genre: String,
+    pub kind: String,
+    pub year: u32,
+    pub seconds: u32,
+    pub size: u64,
+    pub rating: u32,
+    pub plays: u32,
+    pub skips: u32,
+    pub last_play: Option<i64>,
+    pub last_skip: Option<i64>,
+    pub added: Option<i64>,
+    pub favorite: bool,
+    pub checked: bool,
+}

@@ -1,0 +1,7 @@
+/target/
+/tmp/
+__pycache__/
+.DS_Store
+.pytest_cache/
+/.beads/
+/.venv/

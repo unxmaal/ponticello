@@ -1,0 +1,5 @@
+#!/bin/sh
+# The maintainer's old history holds the tracker and is not published.
+while read -r _ sha _ _; do
+    [ -z "$(git log -1 --format=%h "$sha" -- .beads)" ] || { echo "refused: this history holds the tracker" >&2; exit 1; }
+done
