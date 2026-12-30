@@ -1,5 +1,7 @@
 # ponticello
 
+[![ci](https://github.com/unxmaal/ponticello/actions/workflows/ci.yml/badge.svg)](https://github.com/unxmaal/ponticello/actions/workflows/ci.yml)
+
 Syncs Apple Music playlists from a Mac to an Innioasis Y2 music player over Wi-Fi, smart playlists included.
 
 You start a sync on the player. It fetches the playlists you chose, downloads what is new and removes what has left them. The Mac's Music app decides what is in a smart playlist, so nested rules, "not played in the last week" and the rest work as they do on the Mac.
